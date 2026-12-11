@@ -11,6 +11,8 @@ NDK=${ANDROID_NDK:-$PWD/ndk/android-ndk-r30}
 CLANG=$(echo "$NDK"/toolchains/llvm/prebuilt/*/bin/aarch64-linux-android29-clang)
 
 cargo test -q
+# jangan tanam path folder rumah di APK
+RUSTFLAGS="--remap-path-prefix=$HOME=~" \
 CARGO_TARGET_AARCH64_LINUX_ANDROID_LINKER=$CLANG cargo build -q --release --target aarch64-linux-android
 
 rm -rf build && mkdir -p build/classes build/apk/lib/arm64-v8a
