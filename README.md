@@ -7,6 +7,13 @@ Hitungan dan format ditulis dengan Rust; tampilannya Java. Tanpa Gradle, tanpa p
 ↓14 ↑6 KB/s
 ```
 
+## Unduh
+**[⬇ Unduh SpeedBar-0.5.apk](https://github.com/nshidayatullah/speedbar/releases/download/v0.5/SpeedBar-0.5.apk)** (Android 12 ke atas, arm64)
+
+1. Buka tautan di atas dari HP.
+2. Buka file yang terunduh, izinkan pemasangan dari sumber ini.
+3. Samsung: bila diblokir, matikan **Auto Blocker** sementara, lalu nyalakan lagi.
+
 ## Fitur
 - Teks kecepatan di kanan atas bar status, posisinya bisa digeser. Tanpa izin overlay, angka tampil sebagai ikon notifikasi.
 - 7 pilihan tampilan: data hari ini (unduh, unggah, keduanya) atau kecepatan (bit/detik, byte/detik).
